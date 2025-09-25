@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[Gabriele Gasbarri]</title>
+  <meta name="description" content="CV di [Il Tuo Nome] – ruolo, esperienza, competenze, istruzione e contatti." />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Open Graph / Twitter (utile quando condividi il link) -->
+  <meta property="og:title" content="[Il Tuo Nome] · CV" />
+  <meta property="og:description" content="Esperienze, competenze, formazione e progetti." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tuonomeutente.github.io/cv/" />
+
+  <!-- Stili: tutto in un unico file per semplicità -->
+  <style>
+    :root{
+      --bg:#0b1220;        /* sfondo scuro */
+      --bg-soft:#111827;   /* card */
+      --text:#e5e7eb;      /* testo principale */
+      --muted:#94a3b8;     /* testo attenuato */
+      --accent:#22d3ee;    /* ciano */
+      --tag:#1f2937;       /* chip bg */
+      --border:#243041;    /* bordi */
+      --link:#7dd3fc;      /* link */
+      --print-text:#111827; /* per la stampa */
+    }
+    /* Reset minimale */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Noto Sans", "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text);
+      background: radial-gradient(1200px 600px at 20% -10%, #10243e 0%, transparent 60%),
+                  radial-gradient(800px 400px at 110% -20%, #0b4a6f 0%, transparent 50%),
+                  var(--bg);
+      line-height:1.6;
+    }
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .container{
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header{
+      display:grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items:center;
+      padding: 28px;
+      border:1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.00));
+      border-radius: 16px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .avatar{
+      width: 88px;height:88px;border-radius: 16px;object-fit:cover;border:1px solid var(--border);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+    }
+
+    .title{margin:0 0 6px;font-size: clamp(28px, 4vw, 40px);letter-spacing:0.2px}
+    .subtitle{margin:0;color:var(--muted);font-size: clamp(14px, 2vw, 18px)}
+
+    .contact{
+      display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:flex-end
+    }
+    .chip{
+      padding:6px 10px;border-radius:999px;border:1px solid var(--border);background:var(--tag);font-size:14px
+    }
+
+    main{display:grid;gap:20px;margin-top:28px;grid-template-columns: 320px 1fr}
+    @media (max-width: 860px){
+      main{grid-template-columns: 1fr}
+      header{grid-template-columns: 1fr}
+      .contact{justify-content:flex-start}
+    }
+
+    .card{
+      border:1px solid var(--border);background:var(--bg-soft);border-radius:16px;padding:22px
+    }
+    .section-title{margin:0 0 14px;font-size:18px;color:#e2e8f0}
+    .muted{color:var(--muted)}
+
+    .list{display:grid;gap:16px}
+    .item h3{margin:0 0 6px;font-size:16px}
+    .item .meta{font-size:14px;color:var(--muted)}
+    .item p{margin:8px 0 0}
+
+    ul.tags{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+    ul.tags li{background:var(--tag);border:1px solid var(--border);padding:6px 10px;border-radius:999px;font-size:13px}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Stampa: fondo chiaro, rimuovi sfondi decorativi */
+    @media print{
+      body{background:#fff;color:var(--print-text)}
+      header, .card{box-shadow:none;border-color:#e5e7eb;background:#fff}
+      a{color:#111827;text-decoration:underline}
+      .chip, ul.tags li{background:#f3f4f6;border-color:#e5e7eb;color:#111827}
+    }
+  </style>
+
+  <!-- Schema.org (facoltativo ma utile per SEO del CV) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "[Il Tuo Nome]",
+    "jobTitle": "[Ruolo/Posizione]",
+    "url": "https://tuonomeutente.github.io/cv/",
+    "email": "mailto:[tua_email]",
+    "telephone": "[tuo_telefono]",
+    "sameAs": [
+      "https://www.linkedin.com/in/[username]",
+      "https://github.com/[username]",
+      "https://twitter.com/[username]"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- INTESTAZIONE -->
+    <header>
+      <div style="display:flex; gap:16px; align-items:center">
+        <!-- Sostituisci src con la tua foto (puoi caricare profile.jpg nel repo) -->
+        <img class="avatar" src="profile.jpg" alt="Foto di [Il Tuo Nome]" onerror="this.style.display='none'" />
+        <div>
+          <h1 class="title">[Il Tuo Nome]</h1>
+          <p class="subtitle">[Ruolo · Parole chiave · Città/Remote]</p>
+        </div>
+      </div>
+      <div class="contact">
+        <span class="chip">📧 <a href="mailto:[tua_email]">[tua_email]</a></span>
+        <span class="chip">💼 <a href="https://www.linkedin.com/in/[username]">LinkedIn</a></span>
+        <span class="chip">🐙 <a href="https://github.com/[username]">GitHub</a></span>
+        <span class="chip">🌐 <a href="https://[tuo_sito_o_portfolio]">Sito</a></span>
+      </div>
+    </header>
+
+    <main>
+      <!-- COLONNA SINISTRA -->
+      <aside class="card">
+        <h2 class="section-title">Profilo</h2>
+        <p class="muted">Breve riassunto (3–4 righe) che descrive il tuo valore: anni di esperienza, specializzazione, tecnologie chiave e risultati notevoli.
+        </p>
+      </aside>
+
+      <!-- COLONNA DESTRA -->
+      <section class="card">
+        <h2 class="section-title">Esperienza</h2>
+        <div class="list">
+          <!-- ESPERIENZA 1 -->
+          <article class="item">
+            <h3>Azienda / Progetto · Ruolo</h3>
+            <div class="meta">MM AAAA – Presente · Città/Remote</div>
+            <p>• Risultato misurabile #1 (numeri/metriche se possibile)<br>
+               • Responsabilità o tecnologia principale<br>
+               • Impatto sul team/cliente</p>
+            <ul class="tags">
+              <li>Tech 1</li><li>Tech 2</li><li>Metodo 3</li>
+            </ul>
+          </article>
+          <!-- ESPERIENZA 2 -->
+          <article class="item">
+            <h3>Azienda · Ruolo</h3>
+            <div class="meta">MM AAAA – MM AAAA · Città/Remote</div>
+            <p>Breve descrizione dell'attività e dei risultati.</p>
+            <ul class="tags">
+              <li>Stack A</li><li>Stack B</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2 class="section-title">Competenze</h2>
+        <ul class="tags">
+          <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>Python</li><li>SQL</li>
+        </ul>
+      </aside>
+
+      <section class="card">
+        <h2 class="section-title">Istruzione</h2>
+        <div class="list">
+          <article class="item">
+            <h3>Laurea / Diploma – Istituto</h3>
+            <div class="meta">AAAA – AAAA · Voto opzionale</div>
+            <p>Eventuali tesi, esami rilevanti o attività extracurriculari.</p>
+          </article>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2 class="section-title">Progetti</h2>
+        <div class="list">
+          <article class="item">
+            <h3><a href="https://github.com/[username]/[repo-progetto]">Nome progetto</a></h3>
+            <div class="meta">Tecnologie chiave</div>
+            <p>Una riga su cosa fa e perché è interessante.</p>
+          </article>
+        </div>
+      </aside>
+
+      <section class="card">
+        <h2 class="section-title">Lingue</h2>
+        <p>Italiano (madrelingua), Inglese (C1), …</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> [Il Tuo Nome] · <a href="#" onclick="window.print(); return false;">Stampa</a></p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!--
+  COME USARLO (GitHub Pages):
+  1) Crea un repository chiamato "cv" (o come preferisci) nel tuo account.
+  2) Aggiungi questo file come "index.html" alla radice del repository.
+  3) (Opzionale) Carica un file "profile.jpg" come tua foto.
+  4) Vai su Settings → Pages → Source: main / root → Save.
+  5) Il sito sarà disponibile a https://tuonomeutente.github.io/cv/
+
+  Personalizza i blocchi tra [] e le sezioni Esperienza/Competenze/…
+  -->
+</body>
+</html>
